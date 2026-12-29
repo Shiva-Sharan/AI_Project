@@ -1,0 +1,4 @@
+flaskapi
+uvicorn
+pydantic
+sqlalchemy
