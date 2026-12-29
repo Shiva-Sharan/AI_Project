@@ -1,4 +1,4 @@
-flaskapi
+fastapi
 uvicorn
 pydantic
 sqlalchemy
